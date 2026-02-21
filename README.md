@@ -1,36 +1,40 @@
-# ?? Projects Portfolio
+# ðŸ‘‹ Hi, I'm Ketli Keta
 
-Ky është portofoli i projekteve të mia në programim dhe siguri informacioni.  
-Të gjitha projektet janë të dizajnuara për të treguar aftësitë në Python, Java, React, ML, dhe Web Security.
+ðŸŽ“ Computer Science Student  
+ðŸ’» Interested in Machine Learning, Web Development & Cybersecurity  
 
 ---
 
-## 1?? ML Risk & Compliance System
-- **Tech:** Python, ML, React  
-- **Repo:** [GitHub](https://github.com/ketliketa/ml-risk-compliance)  
-- **Përshkrim:** Projekt për menaxhimin e riskut dhe compliance me Machine Learning.  
+## ðŸš€ My Projects
 
-## 2?? Protein Interaction Simulation
+### ðŸ”¹ ML Risk & Compliance Management System
+- **Tech:** React, Python, Machine Learning  
+- **Repo:** [GitHub](https://github.com/ketliketa/ml-risk-compliance)  
+
+### ðŸ”¹ Protein Interaction Simulation
 - **Tech:** Python  
 - **Repo:** [GitHub](https://github.com/ketliketa/protein-interaction-simulation)  
-- **Përshkrim:** Simulimi i ndërveprimeve të proteinave për analiza biologjike.
 
-## 3?? Travel Agency (JavaFX)
-- **Tech:** Java, JavaFX  
+### ðŸ”¹ Travel Agency Management System
+- **Tech:** JavaFX  
 - **Repo:** [GitHub](https://github.com/ketliketa/travel-agency-javafx)  
-- **Përshkrim:** Aplikacion desktop për menaxhimin e një agjensie udhëtimesh.
 
-## 4?? Vodafone Tourist Pack
-- **Tech:** React, Java  
+### ðŸ”¹ TouristPack Vodafone Platform
+- **Tech:** React + Java  
 - **Repo:** [GitHub](https://github.com/ketliketa/touristpack-vodafone)  
-- **Përshkrim:** Web application për menaxhimin e paketeve turistike.
 
-## 5?? WebSecScanner
+### ðŸ”¹ WebSecScanner
 - **Tech:** Python, Web  
 - **Repo:** [GitHub](https://github.com/ketliketa/WebSecScanner)  
-- **Përshkrim:** Analizues i sigurisë së faqeve web për të identifikuar vulnerabilitete.  
 
 ---
 
-### ?? Link i portfolio:
+## ðŸ›  Skills
+- Python, Java, React  
+- Machine Learning  
+- SQL, Git, Linux  
+
+---
+
+### ðŸ”— Portfolio
 [Projects Portfolio GitHub](https://github.com/ketliketa/Projects-Portfolio)
