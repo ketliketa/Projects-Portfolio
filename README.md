@@ -21,7 +21,7 @@
 
 ### 🔹 TouristPack Vodafone Platform
 - **Tech:** React + Java  
-- **Repo:** [GitHub](https://github.com/ketliketa/touristpack-vodafone)  
+- **Repo:** [GitHub](https://github.com/ketliketa/vodafoneweb)  
 
 ### 🔹 WebSecScanner
 - **Tech:** Python, Web  
